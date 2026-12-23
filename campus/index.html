@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>理大校园漫游 · Hox Sun</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/campus/tour.css" />
+  </head>
+  <body>
+    <img class="fallback" alt="" src="/works/campus03.webp" />
+    <canvas
+      id="scene"
+      tabindex="0"
+      aria-label="理大校园自由飞行，拖动环顾，WASD 平移，Q E 升降"
+    ></canvas>
+    <header>
+      <a class="chip" id="back" href="/products">←　作品集</a>
+      <div class="tools">
+        <button id="mapToggle" aria-expanded="false">方位图</button
+        ><button id="reset">复位</button><button id="info">关于</button>
+      </div>
+    </header>
+    <aside>
+      <canvas
+        hidden
+        id="plan"
+        width="300"
+        height="220"
+        aria-label="校园方位"
+      ></canvas
+      ><span id="mapNote" hidden></span>
+    </aside>
+    <span id="bridgeDiagnostic" hidden></span>
+    <output id="load">正在打开校园…</output>
+    <div class="pins">
+      <button hidden data-stop="r803005f">李嘉诚楼 ↗</button
+      ><button hidden data-stop="r802085r">图书馆 ↗</button
+      ><button hidden data-stop="r802097f">大学广场 ↗</button
+      ><button hidden data-stop="r802162r">合影框 ↗</button>
+    </div>
+    <section class="story">
+      <p>POLYU　/　香港理工大学</p>
+      <h1 id="name">大学广场</h1>
+      <div id="caption"></div>
+    </section>
+    <nav aria-label="选取校园视角">
+      <button id="prev" aria-label="上一处">←</button
+      ><select aria-label="全部机位" id="stops"></select
+      ><button id="next" aria-label="下一处">→</button>
+    </nav>
+    <div class="touch">
+      <button data-key="KeyW">前进</button><button data-key="KeyS">后退</button
+      ><button data-key="KeyE">上升</button
+      ><button data-key="KeyQ">下降</button>
+    </div>
+    <div class="guide">
+      <span id="zone"></span>　拖动环顾 · 滚轮前后 · WASD 移动 · Q E
+      升降　<button id="look">自由环顾</button>
+    </div>
+    <dialog>
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <p>HOX SUN　/　个人空间练习</p>
+      <h2>理大校园漫游</h2>
+      <div>
+        我想记下在理大读书时走过的路。可以从大学广场飞到图书馆，也可以到 F
+        座旁的长椅，看看花池离座位有多近。
+      </div>
+      <div>
+        本页以公开漫游站 R8.03 的轻量模型为基础，从 R8.14A 至 R8.29A 的增量中恢复了 68 个网格，包括 F 座花池旁的长椅和 U Garden 西侧的绿植。部分墙体开口、材质与高差仍有差异，未完整恢复 R8.29A 工程。仅供浏览。
+      </div>
+      <div>
+        模型和交互使用 Blender、Three.js 及 AI 辅助制作。楼体及底图资料 ©
+        香港特别行政区政府地政总署，路网 ©
+        <a href="https://www.openstreetmap.org/copyright"
+          >OpenStreetMap 贡献者</a
+        >。
+      </div>
+      <a
+        class="chip"
+        href="https://polyu-campus-walk.hoshinisun.chatgpt.site/"
+        target="_blank"
+        rel="noopener"
+        >打开原漫游网站 ↗</a
+      >
+    </dialog>
+    <script type="module" src="/campus/tour.js"></script>
+  </body>
+</html>
